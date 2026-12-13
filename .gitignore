@@ -1,27 +1,27 @@
 # ============================================================
-# .gitignore для проекта Unity — что НЕ попадает в git
+# .gitignore for a Unity project: what stays out of git
 # ============================================================
 
-# --- Папки, которые Unity создаёт и пересобирает сама ---
-# Library — кеш импорта (аналог node_modules). Самая большая папка проекта.
+# --- Folders Unity creates and rebuilds on its own ---
+# Library: import cache, the largest folder in the project.
 /[Ll]ibrary/
-# Temp — временные файлы, пока открыт редактор.
+# Temp: temporary files while the editor is open.
 /[Tt]emp/
-# Obj — промежуточные файлы компиляции C#.
+# Obj: intermediate C# build output.
 /[Oo]bj/
-# Logs — журналы редактора.
+# Logs: editor logs.
 /[Ll]ogs/
-# UserSettings — личные настройки окон и раскладки редактора.
+# UserSettings: personal window layout and editor preferences.
 /[Uu]ser[Ss]ettings/
-# Сборки игры (.exe и всё к нему) храним не в git, а отдельно.
+# Game builds (.exe and related files) are stored outside git.
 /[Bb]uild/
 /[Bb]uilds/
-# Снимки памяти и записи профайлера.
+# Memory snapshots and profiler recordings.
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
 
-# --- Файлы IDE (Visual Studio, VS Code, Rider) ---
-# Unity генерирует .csproj и .sln заново при каждом открытии.
+# --- IDE files (Visual Studio, VS Code, Rider) ---
+# Unity regenerates .csproj and .sln files every time the project opens.
 .vs/
 .vscode/
 .idea/
@@ -37,18 +37,18 @@
 *.VC.db
 *.tmp
 
-# --- Прочее ---
-# Пакеты .unitypackage — это архивы для импорта, в репозитории не нужны.
+# --- Misc ---
+# .unitypackage files are import archives, not project content.
 *.unitypackage
-# Отчёты о сбоях.
+# Crash reports.
 sysinfo.txt
 crashlytics-build.properties
 
-# Служебные файлы операционных систем.
+# OS metadata files.
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Важно: файлы .meta НЕ игнорируются — они обязаны быть в git
-# вместе со своими ассетами (в них хранится GUID, по которому
-# сцены и префабы находят скрипты, модели и текстуры).
+# Note: .meta files are NOT ignored. They must be committed together
+# with their assets: they hold the GUIDs that scenes and prefabs use
+# to reference scripts, models and textures.
